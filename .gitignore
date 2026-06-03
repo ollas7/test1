@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# uv虚拟环境
+.venv/
+*.pyc
+*.pyo
+*.pyd
+# 环境配置
+.env
+.DS_Store
+Thumbs.db
+# uv缓存
+.uv/
